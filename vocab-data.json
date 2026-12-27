@@ -1,0 +1,1176 @@
+[
+  {
+    "word": "emerge",
+    "day": 0,
+    "meaning": "나타나다, 드러나다",
+    "root": "e(out) + merg(dip)",
+    "core": "Hidden → visible",
+    "examples": [
+      "A new problem emerged yesterday."
+    ]
+  },
+  {
+    "word": "retain",
+    "day": 0,
+    "meaning": "유지하다, 보유하다",
+    "root": "re(back) + tain(hold)",
+    "core": "Keep it. Don't lose it.",
+    "examples": [
+      "Reading helps you retain knowledge."
+    ]
+  },
+  {
+    "word": "sustain",
+    "day": 0,
+    "meaning": "지속시키다, 지탱하다",
+    "root": "sus(from below) + tain(hold)",
+    "core": "Keep something going.",
+    "examples": [
+      "We need money to sustain growth."
+    ]
+  },
+  {
+    "word": "deteriorate",
+    "day": 0,
+    "meaning": "악화되다",
+    "root": "deterior(worse)",
+    "core": "Become worse over time.",
+    "examples": [
+      "His health began to deteriorate."
+    ]
+  },
+  {
+    "word": "exacerbate",
+    "day": 0,
+    "meaning": "악화시키다",
+    "root": "acerb(bitter, harsh)",
+    "core": "Make a bad situation worse.",
+    "examples": [
+      "Heavy rain can exacerbate traffic problems."
+    ]
+  },
+  {
+    "word": "alleviate",
+    "day": 0,
+    "meaning": "완화하다",
+    "root": "lev(light)",
+    "core": "Make pain less severe.",
+    "examples": [
+      "This medicine helps alleviate pain."
+    ]
+  },
+  {
+    "word": "undermine",
+    "day": 0,
+    "meaning": "약화시키다",
+    "root": "under + mine(dig)",
+    "core": "Make something weaker.",
+    "examples": [
+      "Lies can undermine trust."
+    ]
+  },
+  {
+    "word": "indicate",
+    "day": 0,
+    "meaning": "나타내다, 가리키다",
+    "root": "indicare(point out)",
+    "core": "Show something.",
+    "examples": [
+      "The results indicate a problem."
+    ]
+  },
+  {
+    "word": "justify",
+    "day": 0,
+    "meaning": "정당화하다",
+    "root": "just(right) + fy(make)",
+    "core": "Show why it is right.",
+    "examples": [
+      "How can you justify your decision?"
+    ]
+  },
+  {
+    "word": "compelling",
+    "day": 0,
+    "meaning": "설득력 있는",
+    "root": "pel(drive)",
+    "core": "Hard to disagree with.",
+    "examples": [
+      "The police found compelling evidence."
+    ]
+  },
+  {
+    "word": "plausible",
+    "day": 0,
+    "meaning": "그럴듯한",
+    "root": "plaus(applaud)",
+    "core": "It could be true.",
+    "examples": [
+      "His story sounds plausible."
+    ]
+  },
+  {
+    "word": "ambiguous",
+    "day": 0,
+    "meaning": "모호한, 중의적인",
+    "root": "ambi(both ways)",
+    "core": "More than one possible meaning.",
+    "examples": [
+      "Her answer was ambiguous."
+    ]
+  },
+  {
+    "word": "arbitrary",
+    "day": 0,
+    "meaning": "자의적인, 임의적인",
+    "root": "arbiter(judge)",
+    "core": "No clear rule or reason.",
+    "examples": [
+      "The rules were arbitrary and unfair.",
+      "The number was chosen arbitrarily.",
+      "The manager made an arbitrary choice."
+    ]
+  },
+  {
+    "word": "scrutinize",
+    "day": 0,
+    "meaning": "면밀히 검토하다",
+    "root": "scrutari(examine)",
+    "core": "Look at every detail.",
+    "examples": [
+      "The auditor scrutinized the records.",
+      "The police scrutinized the video.",
+      "Investors scrutinize financial reports."
+    ]
+  },
+  {
+    "word": "inevitable",
+    "day": 0,
+    "meaning": "불가피한",
+    "root": "in(not) + evit(avoid) + able",
+    "core": "It will happen. You cannot avoid it.",
+    "examples": [
+      "Change is inevitable."
+    ]
+  },
+  {
+    "word": "reluctant",
+    "day": 0,
+    "meaning": "꺼리는",
+    "root": "luct(struggle)",
+    "core": "I don't really want to do it.",
+    "examples": [
+      "He was reluctant to admit his mistake."
+    ]
+  },
+  {
+    "word": "prevalent",
+    "day": 0,
+    "meaning": "널리 퍼진",
+    "root": "val(be strong)",
+    "core": "Very common.",
+    "examples": [
+      "The disease is prevalent in this area."
+    ]
+  },
+  {
+    "word": "inherent",
+    "day": 0,
+    "meaning": "내재된",
+    "root": "in(inside) + her(stick)",
+    "core": "Naturally part of something.",
+    "examples": [
+      "Every investment has inherent risks."
+    ]
+  },
+  {
+    "word": "substantial",
+    "day": 0,
+    "meaning": "상당한, 실질적인",
+    "root": "sub(under) + st(stand)",
+    "core": "Large enough to matter.",
+    "examples": [
+      "The fire caused substantial damage."
+    ]
+  },
+  {
+    "word": "susceptible",
+    "day": 0,
+    "meaning": "영향받기 쉬운",
+    "root": "suscipere(take up)",
+    "core": "Easily affected.",
+    "examples": [
+      "Children are susceptible to disease."
+    ]
+  },
+  {
+    "word": "detrimental",
+    "day": 0,
+    "meaning": "해로운",
+    "root": "ter(wear)",
+    "core": "Causing harm.",
+    "examples": [
+      "Smoking is detrimental to health."
+    ]
+  },
+  {
+    "word": "reconcile",
+    "day": 0,
+    "meaning": "화해하다, 조화시키다",
+    "root": "re(again) + conciliare(bring together)",
+    "core": "Bring two sides together.",
+    "examples": [
+      "The two friends finally reconciled.",
+      "We must reconcile our differences.",
+      "She tries to reconcile work and family life."
+    ]
+  },
+  {
+    "word": "impose",
+    "day": 1,
+    "meaning": "부과하다",
+    "root": "im(on) + pose(put)",
+    "core": "Make someone accept something.",
+    "examples": [
+      "The government will impose a tax."
+    ]
+  },
+  {
+    "word": "enforce",
+    "day": 1,
+    "meaning": "집행하다",
+    "root": "en + force",
+    "core": "Make people follow rules.",
+    "examples": [
+      "Police must enforce the law."
+    ]
+  },
+  {
+    "word": "hinder",
+    "day": 1,
+    "meaning": "방해하다",
+    "root": "",
+    "core": "Make it hard to move forward.",
+    "examples": [
+      "Traffic can hinder growth."
+    ]
+  },
+  {
+    "word": "inhibit",
+    "day": 1,
+    "meaning": "억제하다",
+    "root": "hib(hold)",
+    "core": "Stop or slow something.",
+    "examples": [
+      "Fear can inhibit creativity.",
+      "Cold temperatures inhibit plant growth.",
+      "The drug inhibits the spread of the virus."
+    ]
+  },
+  {
+    "word": "restrain",
+    "day": 1,
+    "meaning": "제지하다",
+    "root": "strain(draw tight)",
+    "core": "Hold back.",
+    "examples": [
+      "He tried to restrain his anger."
+    ]
+  },
+  {
+    "word": "suppress",
+    "day": 1,
+    "meaning": "억누르다",
+    "root": "press(push)",
+    "core": "Push down. Keep under control.",
+    "examples": [
+      "She tried to suppress her emotions."
+    ]
+  },
+  {
+    "word": "diminish",
+    "day": 1,
+    "meaning": "감소하다, 감소시키다",
+    "root": "min(small)",
+    "core": "Big → small.",
+    "examples": [
+      "The value began to diminish."
+    ]
+  },
+  {
+    "word": "enhance",
+    "day": 1,
+    "meaning": "향상시키다",
+    "root": "",
+    "core": "Good → better.",
+    "examples": [
+      "Exercise can enhance health."
+    ]
+  },
+  {
+    "word": "reinforce",
+    "day": 1,
+    "meaning": "강화하다",
+    "root": "re + force",
+    "core": "Strong → stronger.",
+    "examples": [
+      "We need to reinforce the building."
+    ]
+  },
+  {
+    "word": "mitigate",
+    "day": 1,
+    "meaning": "완화하다",
+    "root": "mitis(mild)",
+    "core": "Bad → less bad.",
+    "examples": [
+      "Insurance helps mitigate risk."
+    ]
+  },
+  {
+    "word": "offset",
+    "day": 1,
+    "meaning": "상쇄하다",
+    "root": "off + set",
+    "core": "Balance one effect with another.",
+    "examples": [
+      "Higher sales helped offset losses."
+    ]
+  },
+  {
+    "word": "compensate",
+    "day": 1,
+    "meaning": "보상하다",
+    "root": "pens(weigh)",
+    "core": "Make up for a loss.",
+    "examples": [
+      "The company compensated him for his injury.",
+      "Hard work can compensate for a lack of experience.",
+      "The airline will compensate passengers for the delay."
+    ]
+  },
+  {
+    "word": "interpret",
+    "day": 1,
+    "meaning": "해석하다",
+    "root": "",
+    "core": "Explain the meaning.",
+    "examples": [
+      "People interpret the message differently."
+    ]
+  },
+  {
+    "word": "imply",
+    "day": 1,
+    "meaning": "암시하다",
+    "root": "ply(fold)",
+    "core": "Suggest without saying directly.",
+    "examples": [
+      "His silence seemed to imply agreement."
+    ]
+  },
+  {
+    "word": "assert",
+    "day": 1,
+    "meaning": "단언하다",
+    "root": "",
+    "core": "Say something firmly.",
+    "examples": [
+      "He asserted that he was right."
+    ]
+  },
+  {
+    "word": "refute",
+    "day": 1,
+    "meaning": "반박하다",
+    "root": "",
+    "core": "Show that a claim is wrong.",
+    "examples": [
+      "She used facts to refute his argument.",
+      "The scientist refuted the theory.",
+      "The video refuted his claim."
+    ]
+  },
+  {
+    "word": "contradict",
+    "day": 1,
+    "meaning": "모순되다, 반박하다",
+    "root": "contra(against) + dict(say)",
+    "core": "Say the opposite.",
+    "examples": [
+      "His actions contradict his words.",
+      "The witnesses contradicted each other.",
+      "The evidence contradicts his story."
+    ]
+  },
+  {
+    "word": "elaborate",
+    "day": 1,
+    "meaning": "상세히 설명하다",
+    "root": "labor(work)",
+    "core": "Give more detail.",
+    "examples": [
+      "Could you elaborate on your answer?",
+      "She mentioned a problem but did not elaborate.",
+      "The teacher asked him to elaborate on his idea."
+    ]
+  },
+  {
+    "word": "facilitate",
+    "day": 1,
+    "meaning": "촉진하다",
+    "root": "facil(easy)",
+    "core": "Make something easier.",
+    "examples": [
+      "Technology can facilitate communication."
+    ]
+  },
+  {
+    "word": "preserve",
+    "day": 1,
+    "meaning": "보존하다",
+    "root": "serv(keep)",
+    "core": "Keep something safe.",
+    "examples": [
+      "We must preserve the environment."
+    ]
+  },
+  {
+    "word": "accommodate",
+    "day": 1,
+    "meaning": "수용하다, 맞추다",
+    "root": "commod(fit)",
+    "core": "Make room for needs.",
+    "examples": [
+      "The hotel can accommodate 200 guests."
+    ]
+  },
+  {
+    "word": "deviate",
+    "day": 1,
+    "meaning": "벗어나다",
+    "root": "de(away) + via(road)",
+    "core": "Move away from the usual path.",
+    "examples": [
+      "The driver deviated from the usual route.",
+      "Do not deviate from the safety rules.",
+      "Results deviated from our expectations."
+    ]
+  },
+  {
+    "word": "prevail",
+    "day": 1,
+    "meaning": "우세하다, 승리하다",
+    "root": "val(be strong)",
+    "core": "Win or be stronger.",
+    "examples": [
+      "Justice will prevail."
+    ]
+  },
+  {
+    "word": "persist",
+    "day": 1,
+    "meaning": "계속되다, 고집하다",
+    "root": "sist(stand)",
+    "core": "Keep going. Don't stop.",
+    "examples": [
+      "The problem may persist for years."
+    ]
+  },
+  {
+    "word": "consecutive",
+    "day": 1,
+    "meaning": "연속적인",
+    "root": "sequ(follow)",
+    "core": "One after another.",
+    "examples": [
+      "He worked seven consecutive days.",
+      "The team won five consecutive games.",
+      "She missed two consecutive classes."
+    ]
+  },
+  {
+    "word": "consistent",
+    "day": 1,
+    "meaning": "일관된",
+    "root": "sist(stand)",
+    "core": "Stay the same over time.",
+    "examples": [
+      "Her performance has been consistent."
+    ]
+  },
+  {
+    "word": "explicit",
+    "day": 1,
+    "meaning": "명시적인",
+    "root": "plic(fold)",
+    "core": "Clearly stated.",
+    "examples": [
+      "The instructions were explicit."
+    ]
+  },
+  {
+    "word": "implicit",
+    "day": 1,
+    "meaning": "암묵적인",
+    "root": "plic(fold)",
+    "core": "Understood but not directly said.",
+    "examples": [
+      "They had an implicit agreement."
+    ]
+  },
+  {
+    "word": "legitimate",
+    "day": 1,
+    "meaning": "정당한, 합법적인",
+    "root": "leg(law)",
+    "core": "Legal or acceptable.",
+    "examples": [
+      "His concern is legitimate.",
+      "This is a legitimate business.",
+      "Police had a legitimate reason to stop the car."
+    ]
+  },
+  {
+    "word": "feasible",
+    "day": 1,
+    "meaning": "실행 가능한",
+    "root": "",
+    "core": "Possible to do.",
+    "examples": [
+      "The plan is technically feasible."
+    ]
+  },
+  {
+    "word": "tentative",
+    "day": 1,
+    "meaning": "잠정적인",
+    "root": "tent(try)",
+    "core": "Not yet final.",
+    "examples": [
+      "We made a tentative decision."
+    ]
+  },
+  {
+    "word": "profound",
+    "day": 1,
+    "meaning": "깊은, 심오한",
+    "root": "profundus(deep)",
+    "core": "Very deep or important.",
+    "examples": [
+      "The accident had a profound impact.",
+      "The book gave me a profound understanding of life.",
+      "The internet brought profound changes."
+    ]
+  },
+  {
+    "word": "redundant",
+    "day": 1,
+    "meaning": "불필요한, 중복된",
+    "root": "",
+    "core": "More than needed.",
+    "examples": [
+      "These extra steps are redundant."
+    ]
+  },
+  {
+    "word": "attribute",
+    "day": 2,
+    "meaning": "~의 결과로 보다, 속성",
+    "root": "",
+    "core": "See something as a result of a cause.",
+    "examples": [
+      "They attribute the delay to heavy rain.",
+      "His success can be attributed to hard work.",
+      "She attributes the mistake to stress."
+    ]
+  },
+  {
+    "word": "constitute",
+    "day": 2,
+    "meaning": "구성하다, 이루다",
+    "root": "",
+    "core": "Form a whole.",
+    "examples": [
+      "These parts constitute the machine.",
+      "Ten players constitute the full team.",
+      "These acts constitute a serious offense."
+    ]
+  },
+  {
+    "word": "comprise",
+    "day": 2,
+    "meaning": "포함하다, 구성되다",
+    "root": "",
+    "core": "Contain the parts of a whole.",
+    "examples": [
+      "The team comprises five members.",
+      "The book comprises ten chapters.",
+      "The committee comprises local residents."
+    ]
+  },
+  {
+    "word": "encompass",
+    "day": 2,
+    "meaning": "포함하다, 아우르다",
+    "root": "en + compass",
+    "core": "Cover a wide range.",
+    "examples": [
+      "The course encompasses many topics.",
+      "The plan encompasses schools and parks.",
+      "The report encompasses several issues."
+    ]
+  },
+  {
+    "word": "entail",
+    "day": 2,
+    "meaning": "수반하다",
+    "root": "",
+    "core": "Make something else necessary.",
+    "examples": [
+      "The job entails travel.",
+      "This choice entails a certain risk.",
+      "The new rule entails extra work."
+    ]
+  },
+  {
+    "word": "undergo",
+    "day": 2,
+    "meaning": "겪다",
+    "root": "under + go",
+    "core": "Go through an experience.",
+    "examples": [
+      "The building will undergo repairs.",
+      "She will undergo surgery.",
+      "The system underwent major changes."
+    ]
+  },
+  {
+    "word": "underlie",
+    "day": 2,
+    "meaning": "기저에 있다",
+    "root": "under + lie",
+    "core": "Be the cause beneath something.",
+    "examples": [
+      "Fear may underlie his anger.",
+      "Several problems underlie the dispute.",
+      "Old beliefs underlie the custom."
+    ]
+  },
+  {
+    "word": "trigger",
+    "day": 2,
+    "meaning": "촉발하다",
+    "root": "",
+    "core": "Cause something to start.",
+    "examples": [
+      "The news triggered a debate.",
+      "A small error can trigger a big problem.",
+      "The alarm triggered a response."
+    ]
+  },
+  {
+    "word": "induce",
+    "day": 2,
+    "meaning": "유도하다, 초래하다",
+    "root": "duc(lead)",
+    "core": "Cause something to happen.",
+    "examples": [
+      "The drug can induce sleep.",
+      "The ad may induce people to buy it.",
+      "Stress can induce headaches."
+    ]
+  },
+  {
+    "word": "provoke",
+    "day": 2,
+    "meaning": "유발하다, 자극하다",
+    "root": "voc(call)",
+    "core": "Cause a strong reaction.",
+    "examples": [
+      "The remark provoked anger.",
+      "His words provoked a strong reaction.",
+      "The decision provoked protests."
+    ]
+  },
+  {
+    "word": "deter",
+    "day": 2,
+    "meaning": "단념시키다, 억제하다",
+    "root": "",
+    "core": "Make someone decide not to do it.",
+    "examples": [
+      "High costs may deter buyers.",
+      "Warning signs deter dangerous behavior.",
+      "Strict rules may deter cheating."
+    ]
+  },
+  {
+    "word": "avert",
+    "day": 2,
+    "meaning": "막다, 피하다",
+    "root": "vert(turn)",
+    "core": "Turn danger away.",
+    "examples": [
+      "Quick action averted a crisis.",
+      "They worked together to avert disaster.",
+      "The driver turned to avert a crash."
+    ]
+  },
+  {
+    "word": "eradicate",
+    "day": 2,
+    "meaning": "근절하다",
+    "root": "radic(root)",
+    "core": "Remove completely.",
+    "examples": [
+      "The program aims to eradicate the disease.",
+      "We hope to eradicate poverty.",
+      "The team aims to eradicate the invasive plant."
+    ]
+  },
+  {
+    "word": "eliminate",
+    "day": 2,
+    "meaning": "제거하다",
+    "root": "",
+    "core": "Remove something.",
+    "examples": [
+      "We must eliminate waste.",
+      "The filter eliminates dust.",
+      "We eliminated unnecessary steps."
+    ]
+  },
+  {
+    "word": "curb",
+    "day": 2,
+    "meaning": "억제하다",
+    "root": "",
+    "core": "Keep something under control.",
+    "examples": [
+      "The city aims to curb pollution.",
+      "New rules curb spending.",
+      "The measures helped curb traffic noise."
+    ]
+  },
+  {
+    "word": "aggravate",
+    "day": 2,
+    "meaning": "악화시키다",
+    "root": "grav(heavy)",
+    "core": "Make a problem worse.",
+    "examples": [
+      "Noise can aggravate stress.",
+      "The delay aggravated the problem.",
+      "Cold air can aggravate a cough."
+    ]
+  },
+  {
+    "word": "hamper",
+    "day": 2,
+    "meaning": "방해하다",
+    "root": "",
+    "core": "Make progress difficult.",
+    "examples": [
+      "Rain hampered the work.",
+      "A lack of money hampered progress.",
+      "The storm hampered rescue efforts."
+    ]
+  },
+  {
+    "word": "impede",
+    "day": 2,
+    "meaning": "방해하다",
+    "root": "ped(foot)",
+    "core": "Make movement difficult.",
+    "examples": [
+      "The mud impeded traffic.",
+      "A fallen tree impeded our journey.",
+      "Fear may impede learning."
+    ]
+  },
+  {
+    "word": "foster",
+    "day": 2,
+    "meaning": "촉진하다, 기르다",
+    "root": "",
+    "core": "Help something grow.",
+    "examples": [
+      "Schools foster curiosity.",
+      "Parents can foster good habits.",
+      "The project fosters teamwork."
+    ]
+  },
+  {
+    "word": "promote",
+    "day": 2,
+    "meaning": "촉진하다, 승진시키다",
+    "root": "mot(move)",
+    "core": "Help something develop.",
+    "examples": [
+      "Exercise promotes health.",
+      "The campaign promotes healthy habits.",
+      "She was promoted to manager."
+    ]
+  },
+  {
+    "word": "bolster",
+    "day": 2,
+    "meaning": "강화하다, 지지하다",
+    "root": "",
+    "core": "Make something stronger.",
+    "examples": [
+      "The report bolstered confidence.",
+      "New evidence bolstered his argument.",
+      "The team bolstered its defenses."
+    ]
+  },
+  {
+    "word": "amend",
+    "day": 2,
+    "meaning": "수정하다",
+    "root": "",
+    "core": "Change something to improve it.",
+    "examples": [
+      "The council amended the rule.",
+      "They amended the contract.",
+      "Lawmakers plan to amend the law."
+    ]
+  },
+  {
+    "word": "revise",
+    "day": 2,
+    "meaning": "수정하다, 개정하다",
+    "root": "vis(see)",
+    "core": "Look again and change.",
+    "examples": [
+      "We revised the plan.",
+      "She revised her essay.",
+      "The team revised its estimate."
+    ]
+  },
+  {
+    "word": "revoke",
+    "day": 2,
+    "meaning": "취소하다",
+    "root": "voc(call)",
+    "core": "Take back permission.",
+    "examples": [
+      "The agency revoked his license.",
+      "The court revoked the order.",
+      "The company revoked his access."
+    ]
+  },
+  {
+    "word": "abolish",
+    "day": 2,
+    "meaning": "폐지하다",
+    "root": "",
+    "core": "End a law or system.",
+    "examples": [
+      "The country abolished the old tax.",
+      "They voted to abolish the rule.",
+      "The government abolished the fee."
+    ]
+  },
+  {
+    "word": "exempt",
+    "day": 2,
+    "meaning": "면제하다",
+    "root": "",
+    "core": "Free someone from a rule.",
+    "examples": [
+      "Children are exempt from the fee.",
+      "The rules exempt small businesses.",
+      "He was exempt from the test."
+    ]
+  },
+  {
+    "word": "authorize",
+    "day": 2,
+    "meaning": "허가하다",
+    "root": "author(authority)",
+    "core": "Give official permission.",
+    "examples": [
+      "The manager authorized the purchase.",
+      "The board authorized the project.",
+      "Only the owner can authorize repairs."
+    ]
+  },
+  {
+    "word": "mandate",
+    "day": 2,
+    "meaning": "명령하다, 의무화하다",
+    "root": "",
+    "core": "Require by official rule.",
+    "examples": [
+      "The law mandates safety checks.",
+      "The school mandates uniforms.",
+      "The regulations mandate regular tests."
+    ]
+  },
+  {
+    "word": "stipulate",
+    "day": 2,
+    "meaning": "명시하다, 규정하다",
+    "root": "",
+    "core": "State a specific condition.",
+    "examples": [
+      "The contract stipulates the payment date.",
+      "The rules stipulate a minimum age.",
+      "The agreement stipulates a deadline."
+    ]
+  },
+  {
+    "word": "adhere",
+    "day": 2,
+    "meaning": "고수하다, 달라붙다",
+    "root": "her(stick)",
+    "core": "Stick to something.",
+    "examples": [
+      "Workers must adhere to safety rules.",
+      "The tape adheres to the wall.",
+      "Please adhere to the plan."
+    ]
+  },
+  {
+    "word": "violate",
+    "day": 2,
+    "meaning": "위반하다",
+    "root": "",
+    "core": "Break a rule or right.",
+    "examples": [
+      "He violated the law.",
+      "They violated the agreement.",
+      "Do not violate the safety rules."
+    ]
+  },
+  {
+    "word": "infringe",
+    "day": 2,
+    "meaning": "침해하다",
+    "root": "",
+    "core": "Break a rule or harm a right.",
+    "examples": [
+      "The policy may infringe privacy.",
+      "Do not infringe on other people's rights.",
+      "The new rule may infringe freedom of speech."
+    ]
+  },
+  {
+    "word": "endorse",
+    "day": 2,
+    "meaning": "지지하다, 승인하다",
+    "root": "",
+    "core": "Publicly support something.",
+    "examples": [
+      "The group endorsed the proposal.",
+      "He endorsed the new plan.",
+      "The union endorsed her campaign."
+    ]
+  },
+  {
+    "word": "advocate",
+    "day": 2,
+    "meaning": "옹호하다",
+    "root": "voc(call)",
+    "core": "Speak in support of something.",
+    "examples": [
+      "She advocates equal rights.",
+      "Many doctors advocate exercise.",
+      "He advocates better public transport."
+    ]
+  },
+  {
+    "word": "oppose",
+    "day": 2,
+    "meaning": "반대하다",
+    "root": "pose(put)",
+    "core": "Stand against something.",
+    "examples": [
+      "Many residents opposed the plan.",
+      "She opposed the decision.",
+      "The group opposes higher taxes."
+    ]
+  },
+  {
+    "word": "dismiss",
+    "day": 2,
+    "meaning": "묵살하다, 해고하다",
+    "root": "miss(send)",
+    "core": "Send away or reject.",
+    "examples": [
+      "The judge dismissed the claim.",
+      "He dismissed the warning.",
+      "The company dismissed the worker."
+    ]
+  },
+  {
+    "word": "dispute",
+    "day": 2,
+    "meaning": "이의를 제기하다, 분쟁",
+    "root": "",
+    "core": "Disagree about something.",
+    "examples": [
+      "They disputed the result.",
+      "They dispute the amount due.",
+      "The two sides settled their dispute."
+    ]
+  },
+  {
+    "word": "contend",
+    "day": 2,
+    "meaning": "주장하다, 경쟁하다",
+    "root": "",
+    "core": "Argue for a view or compete.",
+    "examples": [
+      "He contends that the plan is unfair.",
+      "She contends that the evidence is weak.",
+      "Several teams contend for the title."
+    ]
+  },
+  {
+    "word": "concede",
+    "day": 2,
+    "meaning": "인정하다, 양보하다",
+    "root": "ced(go)",
+    "core": "Give in or admit a point.",
+    "examples": [
+      "She conceded that he was right.",
+      "He conceded defeat.",
+      "I concede that the task is difficult."
+    ]
+  },
+  {
+    "word": "acknowledgment",
+    "day": 2,
+    "meaning": "인정, 확인",
+    "root": "",
+    "core": "Accept that something is true.",
+    "examples": [
+      "He gave an acknowledgment of the error.",
+      "She nodded in acknowledgment.",
+      "The letter included an acknowledgment of the payment."
+    ]
+  },
+  {
+    "word": "coherent",
+    "day": 2,
+    "meaning": "일관성 있는",
+    "root": "her(stick)",
+    "core": "All parts fit together.",
+    "examples": [
+      "She gave a coherent explanation.",
+      "His story was coherent.",
+      "The report offers a coherent plan."
+    ]
+  },
+  {
+    "word": "credible",
+    "day": 2,
+    "meaning": "신뢰할 만한",
+    "root": "cred(believe)",
+    "core": "Able to be believed.",
+    "examples": [
+      "The witness gave a credible account.",
+      "We need a credible source.",
+      "Her explanation seems credible."
+    ]
+  },
+  {
+    "word": "skeptical",
+    "day": 2,
+    "meaning": "회의적인",
+    "root": "",
+    "core": "Not ready to believe.",
+    "examples": [
+      "I am skeptical of the claim.",
+      "He was skeptical about the promise.",
+      "Scientists remain skeptical of the result."
+    ]
+  },
+  {
+    "word": "controversial",
+    "day": 2,
+    "meaning": "논란이 많은",
+    "root": "",
+    "core": "Causing strong disagreement.",
+    "examples": [
+      "The new law is controversial.",
+      "The decision was controversial.",
+      "They discussed a controversial topic."
+    ]
+  },
+  {
+    "word": "biased",
+    "day": 2,
+    "meaning": "편향된",
+    "root": "",
+    "core": "Unfairly favoring one side.",
+    "examples": [
+      "The report was biased.",
+      "The survey was biased toward young people.",
+      "The article is biased against the group."
+    ]
+  },
+  {
+    "word": "impartial",
+    "day": 2,
+    "meaning": "공정한",
+    "root": "im(not) + partial",
+    "core": "Fair to both sides.",
+    "examples": [
+      "A judge must be impartial.",
+      "We need an impartial review.",
+      "An impartial person heard both sides."
+    ]
+  },
+  {
+    "word": "negligible",
+    "day": 2,
+    "meaning": "무시할 만한",
+    "root": "",
+    "core": "Too small to matter.",
+    "examples": [
+      "The cost is negligible.",
+      "The risk is negligible.",
+      "The difference was negligible."
+    ]
+  },
+  {
+    "word": "disproportionate",
+    "day": 2,
+    "meaning": "불균형한",
+    "root": "dis + proportion",
+    "core": "Much too large or small in relation.",
+    "examples": [
+      "The punishment was disproportionate.",
+      "The damage was disproportionate to the small mistake.",
+      "The fee seems disproportionate to the service."
+    ]
+  },
+  {
+    "word": "intrinsic",
+    "day": 2,
+    "meaning": "본질적인, 내재된",
+    "root": "",
+    "core": "Naturally part of something.",
+    "examples": [
+      "The work has intrinsic value.",
+      "Curiosity has intrinsic value.",
+      "Risk is intrinsic to some jobs."
+    ]
+  },
+  {
+    "word": "extraneous",
+    "day": 2,
+    "meaning": "관련 없는, 불필요한",
+    "root": "extra(outside)",
+    "core": "Not part of what matters.",
+    "examples": [
+      "Remove extraneous details.",
+      "The report contains extraneous information.",
+      "Ignore extraneous noise when you study."
+    ]
+  }
+]

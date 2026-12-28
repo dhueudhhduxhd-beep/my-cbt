@@ -1172,5 +1172,605 @@
       "The report contains extraneous information.",
       "Ignore extraneous noise when you study."
     ]
+  },
+  {
+    "word": "abstain",
+    "day": 3,
+    "meaning": "삼가다",
+    "root": "abs(away)+tain(hold)",
+    "core": "Choose not to do something.",
+    "examples": [
+      "He chose to abstain from voting.",
+      "She abstains from alcohol.",
+      "Two members abstained from the vote."
+    ]
+  },
+  {
+    "word": "accrue",
+    "day": 3,
+    "meaning": "누적되다",
+    "root": "ac(to)+crescere(grow)",
+    "core": "Build up over time.",
+    "examples": [
+      "Interest will accrue each month.",
+      "Benefits accrue over time.",
+      "Costs accrued during the delay."
+    ]
+  },
+  {
+    "word": "allocate",
+    "day": 3,
+    "meaning": "배분하다",
+    "root": "al(to)+loc(place)",
+    "core": "Give a share for a purpose.",
+    "examples": [
+      "We allocate money to schools.",
+      "The manager allocated tasks to staff.",
+      "The city allocates land for parks."
+    ]
+  },
+  {
+    "word": "ascertain",
+    "day": 3,
+    "meaning": "확인하다",
+    "root": "",
+    "core": "Find out for sure.",
+    "examples": [
+      "We must ascertain the cause.",
+      "Police tried to ascertain his identity.",
+      "She ascertained whether the door was locked."
+    ]
+  },
+  {
+    "word": "assimilate",
+    "day": 3,
+    "meaning": "흡수하다, 동화하다",
+    "root": "as(to)+simil(like)",
+    "core": "Take in and make part of something.",
+    "examples": [
+      "Students assimilate new ideas.",
+      "The body assimilates nutrients.",
+      "New workers assimilated into the team."
+    ]
+  },
+  {
+    "word": "attain",
+    "day": 3,
+    "meaning": "달성하다",
+    "root": "at(to)+tang(touch)",
+    "core": "Reach a goal.",
+    "examples": [
+      "She attained her goal.",
+      "The team hopes to attain success.",
+      "Few people attain that level."
+    ]
+  },
+  {
+    "word": "circumvent",
+    "day": 3,
+    "meaning": "우회하다",
+    "root": "circum(around)+vent(come)",
+    "core": "Find a way around a barrier.",
+    "examples": [
+      "They tried to circumvent the rule.",
+      "The road circumvents the town.",
+      "The firm circumvented the restriction."
+    ]
+  },
+  {
+    "word": "consolidate",
+    "day": 3,
+    "meaning": "통합하다, 강화하다",
+    "root": "con(together)+solid(firm)",
+    "core": "Join things into one stronger whole.",
+    "examples": [
+      "We consolidated three offices.",
+      "The company consolidated its debts.",
+      "She consolidated her position."
+    ]
+  },
+  {
+    "word": "constrain",
+    "day": 3,
+    "meaning": "제약하다",
+    "root": "con(together)+strain(draw tight)",
+    "core": "Limit what can happen.",
+    "examples": [
+      "Costs constrain our choices.",
+      "Time constraints constrain the project.",
+      "Rules constrain the use of land."
+    ]
+  },
+  {
+    "word": "contemplate",
+    "day": 3,
+    "meaning": "숙고하다",
+    "root": "",
+    "core": "Think carefully about something.",
+    "examples": [
+      "She contemplated a career change.",
+      "He contemplated the offer.",
+      "We are contemplating a new plan."
+    ]
+  },
+  {
+    "word": "convey",
+    "day": 3,
+    "meaning": "전달하다",
+    "root": "",
+    "core": "Carry a message or feeling.",
+    "examples": [
+      "Her smile conveyed relief.",
+      "The letter conveys our concerns.",
+      "Pictures convey information quickly."
+    ]
+  },
+  {
+    "word": "corroborate",
+    "day": 3,
+    "meaning": "뒷받침하다",
+    "root": "cor(together)+robor(strength)",
+    "core": "Support a claim with more evidence.",
+    "examples": [
+      "The video corroborates his story.",
+      "Records corroborated her account.",
+      "A witness corroborated the report."
+    ]
+  },
+  {
+    "word": "deduce",
+    "day": 3,
+    "meaning": "추론하다",
+    "root": "de(from)+duce(lead)",
+    "core": "Reach an answer from facts.",
+    "examples": [
+      "We deduced the cause from the clues.",
+      "She deduced that he was absent.",
+      "Police deduced his location from records."
+    ]
+  },
+  {
+    "word": "defer",
+    "day": 3,
+    "meaning": "미루다",
+    "root": "",
+    "core": "Put something off until later.",
+    "examples": [
+      "We deferred the meeting.",
+      "He deferred payment until June.",
+      "The board deferred its decision."
+    ]
+  },
+  {
+    "word": "deliberate",
+    "day": 3,
+    "meaning": "숙고하다",
+    "root": "",
+    "core": "Think carefully before deciding.",
+    "examples": [
+      "The jury deliberated for hours.",
+      "We must deliberate before voting.",
+      "The committee deliberated on the proposal."
+    ]
+  },
+  {
+    "word": "depict",
+    "day": 3,
+    "meaning": "묘사하다",
+    "root": "de+pict(paint)",
+    "core": "Show what something looks like.",
+    "examples": [
+      "The painting depicts a village.",
+      "The film depicts daily life.",
+      "The chart depicts population growth."
+    ]
+  },
+  {
+    "word": "deplete",
+    "day": 3,
+    "meaning": "고갈시키다",
+    "root": "de(away)+ple(fill)",
+    "core": "Use up a supply.",
+    "examples": [
+      "The drought depleted water supplies.",
+      "Travel depleted her savings.",
+      "The fire depleted our resources."
+    ]
+  },
+  {
+    "word": "discern",
+    "day": 3,
+    "meaning": "분별하다",
+    "root": "dis(apart)+cern(separate)",
+    "core": "Notice a difference or detail.",
+    "examples": [
+      "She discerned a pattern.",
+      "I could discern a faint sound.",
+      "Experts discerned a change in behavior."
+    ]
+  },
+  {
+    "word": "disclose",
+    "day": 3,
+    "meaning": "공개하다",
+    "root": "dis(open)+close(shut)",
+    "core": "Make hidden information known.",
+    "examples": [
+      "The firm disclosed its losses.",
+      "He refused to disclose his name.",
+      "The report discloses new facts."
+    ]
+  },
+  {
+    "word": "disseminate",
+    "day": 3,
+    "meaning": "널리 퍼뜨리다",
+    "root": "dis(apart)+semin(seed)",
+    "core": "Spread information widely.",
+    "examples": [
+      "Schools disseminate health advice.",
+      "The agency disseminated the warning.",
+      "The internet disseminates news quickly."
+    ]
+  },
+  {
+    "word": "distort",
+    "day": 3,
+    "meaning": "왜곡하다",
+    "root": "dis(apart)+tort(twist)",
+    "core": "Change something so it is not accurate.",
+    "examples": [
+      "The mirror distorts her face.",
+      "Rumors distort the facts.",
+      "The lens distorted the image."
+    ]
+  },
+  {
+    "word": "divert",
+    "day": 3,
+    "meaning": "전환하다",
+    "root": "di(away)+vert(turn)",
+    "core": "Turn something in another direction.",
+    "examples": [
+      "Police diverted traffic.",
+      "The canal diverts water.",
+      "Noise diverted my attention."
+    ]
+  },
+  {
+    "word": "elicit",
+    "day": 3,
+    "meaning": "이끌어내다",
+    "root": "e(out)+lic(entice)",
+    "core": "Get a response from someone.",
+    "examples": [
+      "The question elicited a smile.",
+      "The survey elicited many replies.",
+      "His speech elicited strong reactions."
+    ]
+  },
+  {
+    "word": "embody",
+    "day": 3,
+    "meaning": "구현하다",
+    "root": "em(in)+body",
+    "core": "Give a concrete form to an idea.",
+    "examples": [
+      "The law embodies fairness.",
+      "Her actions embody courage.",
+      "The design embodies simplicity."
+    ]
+  },
+  {
+    "word": "evade",
+    "day": 3,
+    "meaning": "회피하다",
+    "root": "e(out)+vad(go)",
+    "core": "Avoid something you should face.",
+    "examples": [
+      "He evaded the question.",
+      "The driver evaded the police.",
+      "Some firms evade taxes."
+    ]
+  },
+  {
+    "word": "exert",
+    "day": 3,
+    "meaning": "행사하다, 가하다",
+    "root": "",
+    "core": "Use force or influence.",
+    "examples": [
+      "Parents exert influence on children.",
+      "The machine exerts pressure.",
+      "She exerted great effort."
+    ]
+  },
+  {
+    "word": "expedite",
+    "day": 3,
+    "meaning": "신속히 처리하다",
+    "root": "",
+    "core": "Make a process faster.",
+    "examples": [
+      "We expedited the delivery.",
+      "The agency expedited the review.",
+      "New software expedites payments."
+    ]
+  },
+  {
+    "word": "fluctuate",
+    "day": 3,
+    "meaning": "변동하다",
+    "root": "fluct(wave)",
+    "core": "Move up and down.",
+    "examples": [
+      "Prices fluctuate daily.",
+      "Temperatures fluctuate in spring.",
+      "Demand fluctuates throughout the year."
+    ]
+  },
+  {
+    "word": "formulate",
+    "day": 3,
+    "meaning": "수립하다",
+    "root": "form(shape)",
+    "core": "Create a clear plan or idea.",
+    "examples": [
+      "We formulated a strategy.",
+      "Scientists formulated a theory.",
+      "The team formulated new rules."
+    ]
+  },
+  {
+    "word": "incur",
+    "day": 3,
+    "meaning": "부담하게 되다",
+    "root": "in(into)+cur(run)",
+    "core": "Become responsible for a cost or loss.",
+    "examples": [
+      "The firm incurred heavy losses.",
+      "You may incur a fee.",
+      "The project incurred extra costs."
+    ]
+  },
+  {
+    "word": "integrate",
+    "day": 3,
+    "meaning": "통합하다",
+    "root": "integr(whole)",
+    "core": "Make parts work together.",
+    "examples": [
+      "We integrated two systems.",
+      "Schools integrate technology into lessons.",
+      "The team integrated new members."
+    ]
+  },
+  {
+    "word": "invoke",
+    "day": 3,
+    "meaning": "호소하다, 원용하다",
+    "root": "in(on)+voc(call)",
+    "core": "Call on a rule or power.",
+    "examples": [
+      "The lawyer invoked the law.",
+      "The president invoked emergency powers.",
+      "She invoked her right to remain silent."
+    ]
+  },
+  {
+    "word": "jeopardize",
+    "day": 3,
+    "meaning": "위태롭게 하다",
+    "root": "",
+    "core": "Put something at risk.",
+    "examples": [
+      "The delay jeopardized the plan.",
+      "Careless driving jeopardizes lives.",
+      "The error jeopardized his job."
+    ]
+  },
+  {
+    "word": "mobilize",
+    "day": 3,
+    "meaning": "동원하다",
+    "root": "mobil(move)",
+    "core": "Get people or resources ready to act.",
+    "examples": [
+      "The city mobilized rescue teams.",
+      "Volunteers mobilized after the flood.",
+      "The group mobilized public support."
+    ]
+  },
+  {
+    "word": "negate",
+    "day": 3,
+    "meaning": "무효화하다",
+    "root": "neg(deny)",
+    "core": "Cancel the effect of something.",
+    "examples": [
+      "The cost negates the benefit.",
+      "One mistake negated their progress.",
+      "This does not negate the evidence."
+    ]
+  },
+  {
+    "word": "obstruct",
+    "day": 3,
+    "meaning": "가로막다",
+    "root": "ob(against)+struct(build)",
+    "core": "Block movement or progress.",
+    "examples": [
+      "A truck obstructed the road.",
+      "The wall obstructs the view.",
+      "He obstructed the investigation."
+    ]
+  },
+  {
+    "word": "perceive",
+    "day": 3,
+    "meaning": "인지하다",
+    "root": "per(through)+ceive(take)",
+    "core": "Notice or understand something.",
+    "examples": [
+      "She perceived a change in tone.",
+      "People perceive risk differently.",
+      "He perceived a threat."
+    ]
+  },
+  {
+    "word": "perpetuate",
+    "day": 3,
+    "meaning": "지속시키다",
+    "root": "perpet(continuous)",
+    "core": "Make something continue for a long time.",
+    "examples": [
+      "Rumors perpetuate fear.",
+      "The policy perpetuates inequality.",
+      "These stories perpetuate a myth."
+    ]
+  },
+  {
+    "word": "preclude",
+    "day": 3,
+    "meaning": "배제하다",
+    "root": "pre(before)+clude(close)",
+    "core": "Make something impossible.",
+    "examples": [
+      "The injury precluded travel.",
+      "High costs preclude expansion.",
+      "The rules preclude late entry."
+    ]
+  },
+  {
+    "word": "procure",
+    "day": 3,
+    "meaning": "조달하다",
+    "root": "",
+    "core": "Get something that is needed.",
+    "examples": [
+      "The hospital procured supplies.",
+      "We procured new equipment.",
+      "The agency procures food for shelters."
+    ]
+  },
+  {
+    "word": "rectify",
+    "day": 3,
+    "meaning": "바로잡다",
+    "root": "rect(right)+fy(make)",
+    "core": "Make something right again.",
+    "examples": [
+      "We rectified the error.",
+      "The firm rectified the defect.",
+      "She tried to rectify the situation."
+    ]
+  },
+  {
+    "word": "render",
+    "day": 3,
+    "meaning": "만들다, 제공하다",
+    "root": "",
+    "core": "Make something become a certain way.",
+    "examples": [
+      "The storm rendered roads unsafe.",
+      "The news rendered him speechless.",
+      "The court rendered a decision."
+    ]
+  },
+  {
+    "word": "rescind",
+    "day": 3,
+    "meaning": "철회하다",
+    "root": "re(back)+scind(cut)",
+    "core": "Officially cancel something.",
+    "examples": [
+      "The board rescinded its decision.",
+      "The city rescinded the permit.",
+      "The employer rescinded the offer."
+    ]
+  },
+  {
+    "word": "resolve",
+    "day": 3,
+    "meaning": "해결하다",
+    "root": "re+solve(loosen)",
+    "core": "Find an answer to a problem.",
+    "examples": [
+      "We resolved the dispute.",
+      "She resolved the issue quickly.",
+      "The team resolved a technical problem."
+    ]
+  },
+  {
+    "word": "retrieve",
+    "day": 3,
+    "meaning": "되찾다",
+    "root": "",
+    "core": "Get something back.",
+    "examples": [
+      "He retrieved his keys.",
+      "The system retrieves old records.",
+      "She retrieved the lost file."
+    ]
+  },
+  {
+    "word": "scrap",
+    "day": 3,
+    "meaning": "폐기하다",
+    "root": "",
+    "core": "Throw away a plan or object.",
+    "examples": [
+      "They scrapped the old plan.",
+      "The city scrapped the project.",
+      "We scrapped the broken machine."
+    ]
+  },
+  {
+    "word": "speculate",
+    "day": 3,
+    "meaning": "추측하다",
+    "root": "spec(look)",
+    "core": "Guess without enough facts.",
+    "examples": [
+      "People speculated about the cause.",
+      "Experts speculate that prices will rise.",
+      "Do not speculate without evidence."
+    ]
+  },
+  {
+    "word": "substantiate",
+    "day": 3,
+    "meaning": "입증하다",
+    "root": "substance",
+    "core": "Show that a claim is supported by facts.",
+    "examples": [
+      "She substantiated her claim with records.",
+      "The data substantiates the report.",
+      "He could not substantiate the accusation."
+    ]
+  },
+  {
+    "word": "surpass",
+    "day": 3,
+    "meaning": "능가하다",
+    "root": "sur(over)+pass",
+    "core": "Go beyond a level or another person.",
+    "examples": [
+      "Sales surpassed expectations.",
+      "She surpassed her previous score.",
+      "Demand surpassed supply."
+    ]
+  },
+  {
+    "word": "undue",
+    "day": 3,
+    "meaning": "과도한, 부당한",
+    "root": "un(not)+due",
+    "core": "More than is right or needed.",
+    "examples": [
+      "Avoid undue pressure.",
+      "The delay caused undue hardship.",
+      "He received undue attention."
+    ]
   }
 ]

@@ -1772,5 +1772,605 @@
       "The delay caused undue hardship.",
       "He received undue attention."
     ]
+  },
+  {
+    "word": "assumption",
+    "day": 4,
+    "meaning": "가정",
+    "root": "sumere (take)",
+    "core": "An idea taken as true.",
+    "examples": [
+      "Her assumption was wrong.",
+      "We questioned that assumption.",
+      "The plan rests on an assumption."
+    ]
+  },
+  {
+    "word": "rationale",
+    "day": 4,
+    "meaning": "논리적 근거",
+    "root": "ratio (reason)",
+    "core": "The reason for a choice.",
+    "examples": [
+      "Explain your rationale.",
+      "The rationale was clear.",
+      "We discussed the rationale for the rule."
+    ]
+  },
+  {
+    "word": "verify",
+    "day": 4,
+    "meaning": "검증하다",
+    "root": "verus (true)",
+    "core": "Check that something is true.",
+    "examples": [
+      "Please verify your address.",
+      "We verified the figures.",
+      "The officer verified the report."
+    ]
+  },
+  {
+    "word": "validate",
+    "day": 4,
+    "meaning": "타당성을 확인하다",
+    "root": "validus (strong)",
+    "core": "Show that something is valid.",
+    "examples": [
+      "The test validates the method.",
+      "We must validate the results.",
+      "The system validates each entry."
+    ]
+  },
+  {
+    "word": "distinguish",
+    "day": 4,
+    "meaning": "구별하다",
+    "root": "",
+    "core": "See the difference.",
+    "examples": [
+      "I can distinguish the two colors.",
+      "Distinguish facts from opinions.",
+      "She distinguished his voice from the others."
+    ]
+  },
+  {
+    "word": "differentiate",
+    "day": 4,
+    "meaning": "차이를 구분하다",
+    "root": "different",
+    "core": "Show or recognize a difference.",
+    "examples": [
+      "The test differentiates the two groups.",
+      "Children learn to differentiate sounds.",
+      "The company differentiates its products."
+    ]
+  },
+  {
+    "word": "diagnose",
+    "day": 4,
+    "meaning": "진단하다",
+    "root": "dia + gnosis (knowledge)",
+    "core": "Find the cause of a problem.",
+    "examples": [
+      "Doctors diagnose illnesses.",
+      "We diagnosed the fault.",
+      "The engineer diagnosed the problem."
+    ]
+  },
+  {
+    "word": "presume",
+    "day": 4,
+    "meaning": "추정하다",
+    "root": "pre (before) + sumere (take)",
+    "core": "Believe something before checking.",
+    "examples": [
+      "I presume he is busy.",
+      "Do not presume guilt.",
+      "We presumed the road was open."
+    ]
+  },
+  {
+    "word": "postulate",
+    "day": 4,
+    "meaning": "가정하다",
+    "root": "",
+    "core": "Suggest an idea to start with.",
+    "examples": [
+      "Scientists postulate a new cause.",
+      "The theory postulates two forces.",
+      "She postulated a link between the events."
+    ]
+  },
+  {
+    "word": "conjecture",
+    "day": 4,
+    "meaning": "추측",
+    "root": "con (together) + jacere (throw)",
+    "core": "A guess without enough facts.",
+    "examples": [
+      "That is only conjecture.",
+      "His conjecture proved correct.",
+      "The report contains conjecture."
+    ]
+  },
+  {
+    "word": "conform",
+    "day": 4,
+    "meaning": "순응하다",
+    "root": "con (together) + form",
+    "core": "Follow a standard.",
+    "examples": [
+      "The design conforms to the rules.",
+      "Workers must conform to safety standards.",
+      "The product conforms to the law."
+    ]
+  },
+  {
+    "word": "sanction",
+    "day": 4,
+    "meaning": "제재; 승인",
+    "root": "",
+    "core": "An official penalty or approval.",
+    "examples": [
+      "The country faced sanctions.",
+      "The committee sanctioned the plan.",
+      "The court imposed a sanction."
+    ]
+  },
+  {
+    "word": "legislate",
+    "day": 4,
+    "meaning": "입법하다",
+    "root": "leg (law)",
+    "core": "Make laws.",
+    "examples": [
+      "Parliament can legislate on this issue.",
+      "They legislated against fraud.",
+      "It is difficult to legislate fairly."
+    ]
+  },
+  {
+    "word": "ratify",
+    "day": 4,
+    "meaning": "비준하다",
+    "root": "ratus (approved)",
+    "core": "Give final official approval.",
+    "examples": [
+      "The members ratified the treaty.",
+      "Congress must ratify the agreement.",
+      "Both sides agreed to ratify it."
+    ]
+  },
+  {
+    "word": "delegate",
+    "day": 4,
+    "meaning": "위임하다",
+    "root": "",
+    "core": "Give a task or power to another.",
+    "examples": [
+      "She delegated the task.",
+      "Managers delegate authority.",
+      "He delegated the work to his team."
+    ]
+  },
+  {
+    "word": "entitle",
+    "day": 4,
+    "meaning": "자격을 부여하다",
+    "root": "title",
+    "core": "Give someone a right.",
+    "examples": [
+      "The ticket entitles you to entry.",
+      "Workers are entitled to rest.",
+      "The law entitles her to compensation."
+    ]
+  },
+  {
+    "word": "accountability",
+    "day": 4,
+    "meaning": "책무성",
+    "root": "account",
+    "core": "Being answerable for actions.",
+    "examples": [
+      "The policy improves accountability.",
+      "Citizens demand accountability.",
+      "Clear records support accountability."
+    ]
+  },
+  {
+    "word": "jurisdiction",
+    "day": 4,
+    "meaning": "관할권",
+    "root": "jur (law) + dict (say)",
+    "core": "Official power over a matter.",
+    "examples": [
+      "The court has jurisdiction.",
+      "This case falls outside our jurisdiction.",
+      "The agency has limited jurisdiction."
+    ]
+  },
+  {
+    "word": "compliance",
+    "day": 4,
+    "meaning": "준수",
+    "root": "",
+    "core": "Following rules.",
+    "examples": [
+      "We checked compliance with the law.",
+      "Compliance is mandatory.",
+      "The audit revealed poor compliance."
+    ]
+  },
+  {
+    "word": "consensus",
+    "day": 4,
+    "meaning": "합의",
+    "root": "con (together) + sentire (feel)",
+    "core": "General agreement.",
+    "examples": [
+      "We reached a consensus.",
+      "There is no consensus yet.",
+      "The group built a consensus."
+    ]
+  },
+  {
+    "word": "adapt",
+    "day": 4,
+    "meaning": "적응하다",
+    "root": "apt (fit)",
+    "core": "Change to fit a new situation.",
+    "examples": [
+      "Animals adapt to cold weather.",
+      "We adapted to the new rules.",
+      "She adapted her plan."
+    ]
+  },
+  {
+    "word": "adjust",
+    "day": 4,
+    "meaning": "조정하다",
+    "root": "just (right)",
+    "core": "Make a change to fit better.",
+    "examples": [
+      "Adjust the chair height.",
+      "He adjusted the schedule.",
+      "We adjusted to the new routine."
+    ]
+  },
+  {
+    "word": "modify",
+    "day": 4,
+    "meaning": "수정하다",
+    "root": "modus (measure)",
+    "core": "Change part of something.",
+    "examples": [
+      "Please modify the design.",
+      "They modified the rules.",
+      "She modified her diet."
+    ]
+  },
+  {
+    "word": "transform",
+    "day": 4,
+    "meaning": "변형하다",
+    "root": "trans (across) + form",
+    "core": "Change greatly.",
+    "examples": [
+      "Heat transforms ice into water.",
+      "Technology transformed the office.",
+      "The project transformed the town."
+    ]
+  },
+  {
+    "word": "reform",
+    "day": 4,
+    "meaning": "개혁하다",
+    "root": "re (again) + form",
+    "core": "Improve a system by changing it.",
+    "examples": [
+      "They reformed the tax system.",
+      "The law needs reform.",
+      "The government plans to reform education."
+    ]
+  },
+  {
+    "word": "restore",
+    "day": 4,
+    "meaning": "복구하다",
+    "root": "",
+    "core": "Bring back an earlier state.",
+    "examples": [
+      "They restored power.",
+      "The treatment restored his health.",
+      "We must restore public trust."
+    ]
+  },
+  {
+    "word": "rehabilitate",
+    "day": 4,
+    "meaning": "재활시키다",
+    "root": "re (again) + habil (able)",
+    "core": "Help someone or something work well again.",
+    "examples": [
+      "Therapy rehabilitates injured patients.",
+      "The city rehabilitated the old building.",
+      "The program helps rehabilitate offenders."
+    ]
+  },
+  {
+    "word": "recuperate",
+    "day": 4,
+    "meaning": "회복하다",
+    "root": "",
+    "core": "Get health or strength back.",
+    "examples": [
+      "She needs time to recuperate.",
+      "He recuperated at home.",
+      "Patients recuperate after surgery."
+    ]
+  },
+  {
+    "word": "replenish",
+    "day": 4,
+    "meaning": "보충하다",
+    "root": "plen (full)",
+    "core": "Fill up again.",
+    "examples": [
+      "We replenished our water supply.",
+      "The store replenishes its stock.",
+      "Rain replenishes the lake."
+    ]
+  },
+  {
+    "word": "revitalize",
+    "day": 4,
+    "meaning": "활성화하다",
+    "root": "re (again) + vita (life)",
+    "core": "Give new energy.",
+    "examples": [
+      "The project revitalized the town.",
+      "They hope to revitalize trade.",
+      "New ideas revitalized the team."
+    ]
+  },
+  {
+    "word": "mediate",
+    "day": 4,
+    "meaning": "중재하다",
+    "root": "medi (middle)",
+    "core": "Help sides reach agreement.",
+    "examples": [
+      "She mediated the dispute.",
+      "A teacher mediated between the students.",
+      "They asked him to mediate."
+    ]
+  },
+  {
+    "word": "negotiate",
+    "day": 4,
+    "meaning": "협상하다",
+    "root": "",
+    "core": "Talk to reach agreement.",
+    "examples": [
+      "We negotiated a price.",
+      "They negotiated a contract.",
+      "The union will negotiate with management."
+    ]
+  },
+  {
+    "word": "arbitrate",
+    "day": 4,
+    "meaning": "중재 판정하다",
+    "root": "arbiter (judge)",
+    "core": "Decide how to settle a dispute.",
+    "examples": [
+      "A judge arbitrated the dispute.",
+      "They chose an expert to arbitrate.",
+      "The panel will arbitrate the claim."
+    ]
+  },
+  {
+    "word": "compromise",
+    "day": 4,
+    "meaning": "타협하다",
+    "root": "",
+    "core": "Agree by giving up something.",
+    "examples": [
+      "Both sides compromised.",
+      "We reached a compromise.",
+      "They refused to compromise on safety."
+    ]
+  },
+  {
+    "word": "confront",
+    "day": 4,
+    "meaning": "직면하다",
+    "root": "front (face)",
+    "core": "Face a difficult problem.",
+    "examples": [
+      "We must confront the problem.",
+      "She confronted her fears.",
+      "The city confronted a housing crisis."
+    ]
+  },
+  {
+    "word": "withstand",
+    "day": 4,
+    "meaning": "견디다",
+    "root": "with (against) + stand",
+    "core": "Stay strong against force.",
+    "examples": [
+      "The wall can withstand wind.",
+      "The bridge withstood the storm.",
+      "Plants withstand cold differently."
+    ]
+  },
+  {
+    "word": "retaliate",
+    "day": 4,
+    "meaning": "보복하다",
+    "root": "",
+    "core": "Act against someone in return for harm.",
+    "examples": [
+      "He refused to retaliate.",
+      "The company retaliated against critics.",
+      "They feared the group would retaliate."
+    ]
+  },
+  {
+    "word": "rebut",
+    "day": 4,
+    "meaning": "반박하다",
+    "root": "",
+    "core": "Argue against a claim.",
+    "examples": [
+      "She rebutted the accusation.",
+      "The lawyer rebutted the argument.",
+      "New evidence rebuts the claim."
+    ]
+  },
+  {
+    "word": "denounce",
+    "day": 4,
+    "meaning": "공개적으로 비난하다",
+    "root": "",
+    "core": "Publicly say something is wrong.",
+    "examples": [
+      "They denounced the violence.",
+      "The mayor denounced corruption.",
+      "She denounced the unfair rule."
+    ]
+  },
+  {
+    "word": "appease",
+    "day": 4,
+    "meaning": "달래다",
+    "root": "",
+    "core": "Make an angry person calmer.",
+    "examples": [
+      "He tried to appease the crowd.",
+      "The offer appeased the customer.",
+      "The change did not appease critics."
+    ]
+  },
+  {
+    "word": "resilient",
+    "day": 4,
+    "meaning": "회복력 있는",
+    "root": "re (back) + salire (jump)",
+    "core": "Able to recover after difficulty.",
+    "examples": [
+      "Children can be resilient.",
+      "The economy proved resilient.",
+      "A resilient team learns from failure."
+    ]
+  },
+  {
+    "word": "vulnerable",
+    "day": 4,
+    "meaning": "취약한",
+    "root": "vulnus (wound)",
+    "core": "Easily harmed.",
+    "examples": [
+      "Young plants are vulnerable to frost.",
+      "The system is vulnerable to attacks.",
+      "We must protect vulnerable people."
+    ]
+  },
+  {
+    "word": "robust",
+    "day": 4,
+    "meaning": "견고한",
+    "root": "robur (strength)",
+    "core": "Strong and able to work well.",
+    "examples": [
+      "We need a robust system.",
+      "The evidence is robust.",
+      "The machine has a robust design."
+    ]
+  },
+  {
+    "word": "volatile",
+    "day": 4,
+    "meaning": "변동성이 큰",
+    "root": "",
+    "core": "Likely to change suddenly.",
+    "examples": [
+      "Prices are volatile.",
+      "The market became volatile.",
+      "It was a volatile situation."
+    ]
+  },
+  {
+    "word": "pervasive",
+    "day": 4,
+    "meaning": "만연한",
+    "root": "per (through) + vadere (go)",
+    "core": "Present in many places.",
+    "examples": [
+      "Fear was pervasive.",
+      "Pollution is a pervasive problem.",
+      "Technology has a pervasive influence."
+    ]
+  },
+  {
+    "word": "ubiquitous",
+    "day": 4,
+    "meaning": "어디에나 존재하는",
+    "root": "ubique (everywhere)",
+    "core": "Found almost everywhere.",
+    "examples": [
+      "Phones are ubiquitous.",
+      "Plastic is ubiquitous in modern life.",
+      "The logo became ubiquitous."
+    ]
+  },
+  {
+    "word": "obsolete",
+    "day": 4,
+    "meaning": "구식의",
+    "root": "",
+    "core": "No longer used or needed.",
+    "examples": [
+      "The equipment is obsolete.",
+      "New technology made it obsolete.",
+      "We replaced obsolete machines."
+    ]
+  },
+  {
+    "word": "indispensable",
+    "day": 4,
+    "meaning": "필수적인",
+    "root": "in (not) + dispensable",
+    "core": "Too important to do without.",
+    "examples": [
+      "Water is indispensable to life.",
+      "She became indispensable to the team.",
+      "This tool is indispensable."
+    ]
+  },
+  {
+    "word": "inadequate",
+    "day": 4,
+    "meaning": "불충분한",
+    "root": "in (not) + adequate",
+    "core": "Not enough or not good enough.",
+    "examples": [
+      "The lighting is inadequate.",
+      "We had inadequate supplies.",
+      "The response was inadequate."
+    ]
+  },
+  {
+    "word": "discrete",
+    "day": 4,
+    "meaning": "개별적인; 분리된",
+    "root": "dis (apart) + cernere (separate)",
+    "core": "Separate from other things.",
+    "examples": [
+      "The task has three discrete steps.",
+      "The data fall into discrete groups.",
+      "Each unit is discrete."
+    ]
   }
 ]
